@@ -11,7 +11,7 @@
     "./package.json": "./package.json"
   },
   "dependencies": {
-    "minimatch-modern": "npm:minimatch@11.0.3"
+    "minimatch-modern": "npm:minimatch@11.0.10"
   },
   "engines": {
     "node": "^22.23.4"

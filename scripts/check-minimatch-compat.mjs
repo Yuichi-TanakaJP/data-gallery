@@ -17,10 +17,10 @@ test('clean-install graph uses real registry minimatch11 and all reviewed source
   const matchers = Object.entries(lock.packages).filter(([name]) => /node_modules\/(minimatch|minimatch-modern)$/.test(name));
   assert.ok(matchers.length >= 2);
   for (const [name, value] of matchers) {
-    assert.equal(value.version, '11.0.3', name);
+    assert.equal(value.version, '11.0.10', name);
     assert.ok(value.resolved?.startsWith('https://registry.npmjs.org/minimatch/'), name);
   }
-  assert.equal(createRequire(require.resolve('@local/minimatch-legacy-bridge'))('minimatch-modern/package.json').version, '11.0.3');
+  assert.equal(createRequire(require.resolve('@local/minimatch-legacy-bridge'))('minimatch-modern/package.json').version, '11.0.10');
 });
 
 test('public ESM config parents load through their actual import entry points', async () => {
@@ -89,7 +89,7 @@ function withInstallerFixture(action) {
     }
     const backend = path.join(dir, 'node_modules/minimatch-modern');
     mkdirSync(backend, { recursive: true });
-    writeFileSync(path.join(backend, 'package.json'), JSON.stringify({ name: 'minimatch', version: '11.0.3', main: 'index.cjs' }));
+    writeFileSync(path.join(backend, 'package.json'), JSON.stringify({ name: 'minimatch', version: '11.0.10', main: 'index.cjs' }));
     // This stub exercises installer loading only; matching uses real installed parents above.
     writeFileSync(path.join(backend, 'index.cjs'), 'exports.Minimatch = class {};');
     action(dir);

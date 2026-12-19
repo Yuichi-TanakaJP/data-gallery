@@ -35,35 +35,46 @@
     "@types/react-dom": "^19",
     "eslint": "9.33.0",
     "eslint-config-next": "15.5.31",
+    "minimatch-modern": "npm:minimatch@11.0.10",
     "tailwindcss": "4.3.5",
     "typescript": "^5"
   },
   "overrides": {
-    "sharp": "0.35.5",
+    "sharp": {
+      ".": "0.35.5",
+      "semver": "7.8.6"
+    },
     "postcss": "8.5.35",
     "@eslint/config-array@0.21.0": {
-      "minimatch": "11.0.3"
+      "minimatch": "11.0.10"
     },
     "@eslint/eslintrc@3.3.1": {
-      "minimatch": "11.0.3"
+      "minimatch": "11.0.10"
     },
     "@typescript-eslint/typescript-estree@8.40.0": {
-      "minimatch": "11.0.3"
+      "minimatch": "11.0.10",
+      "semver": "7.8.6"
     },
     "eslint@9.33.0": {
-      "minimatch": "11.0.3"
+      "minimatch": "11.0.10",
+      "cross-spawn": "7.1.2"
     },
     "eslint-plugin-import@2.32.0": {
-      "minimatch": "11.0.3"
+      "minimatch": "11.0.10",
+      "semver": "6.3.2"
     },
     "eslint-plugin-jsx-a11y@6.10.2": {
-      "minimatch": "11.0.3"
+      "minimatch": "11.0.10"
     },
     "eslint-plugin-react@7.37.5": {
-      "minimatch": "11.0.3"
+      "minimatch": "11.0.10",
+      "semver": "6.3.2"
     },
     "@supabase/realtime-js": {
       "ws": "8.23.4"
+    },
+    "is-bun-module": {
+      "semver": "7.8.6"
     }
   },
   "engines": {
