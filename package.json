@@ -21,26 +21,26 @@
     "@mui/system": "^7.3.1",
     "@mui/utils": "^7.3.1",
     "@supabase/supabase-js": "^2.55.0",
-    "next": "15.5.28",
+    "next": "15.5.31",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "zod": "^4.0.17"
   },
   "devDependencies": {
     "@eslint/eslintrc": "3.3.1",
-    "@tailwindcss/postcss": "^4",
+    "@local/minimatch-legacy-bridge": "file:tooling/minimatch-legacy-bridge",
+    "@tailwindcss/postcss": "4.3.5",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "9.33.0",
-    "eslint-config-next": "15.5.28",
-    "tailwindcss": "^4",
-    "typescript": "^5",
-    "@local/minimatch-legacy-bridge": "file:tooling/minimatch-legacy-bridge"
+    "eslint-config-next": "15.5.31",
+    "tailwindcss": "4.3.5",
+    "typescript": "^5"
   },
   "overrides": {
     "sharp": "0.35.5",
-    "postcss": "8.5.23",
+    "postcss": "8.5.35",
     "@eslint/config-array@0.21.0": {
       "minimatch": "11.0.3"
     },
@@ -61,6 +61,9 @@
     },
     "eslint-plugin-react@7.37.5": {
       "minimatch": "11.0.3"
+    },
+    "@supabase/realtime-js": {
+      "ws": "8.23.4"
     }
   },
   "engines": {
