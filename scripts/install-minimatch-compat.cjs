@@ -36,7 +36,7 @@ if (present.length === 0 && !checkOnly) {
   }
   const fromBridge = createRequire(bridge);
   const backend = fromBridge('minimatch-modern/package.json');
-  if (backend.name !== 'minimatch' || backend.version !== '11.0.3' || !fs.realpathSync(fromBridge.resolve('minimatch-modern')).startsWith(modules)) throw new Error('Unexpected minimatch backend');
+  if (backend.name !== 'minimatch' || backend.version !== '11.0.10' || !fs.realpathSync(fromBridge.resolve('minimatch-modern')).startsWith(modules)) throw new Error('Unexpected minimatch backend');
   const loaded = rootRequire('@local/minimatch-legacy-bridge');
   if (typeof loaded !== 'function' || typeof loaded.Minimatch !== 'function') throw new Error('Invalid minimatch bridge exports');
   // Validate every original before changing any dependency source.
